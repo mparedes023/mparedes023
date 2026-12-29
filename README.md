@@ -1,6 +1,6 @@
 ## Hi, I'm Melissa! ⋆𖦹⋆ˎˊ˗
 
-Computer Programming & Analysis Student @ <i>Humber Polytechnic</i> <br>
+Computer Programming & Analysis @ <i>Humber Polytechnic</i> <br>
 Specializing in Web & Mobile Application Development | UX/UI Design & Brand Identity
 
 I enjoy bringing ideas to life through web and mobile development, combining my interest in programming with visual design and creative problem-solving. I'm especially drawn to building interactive applications and designing user interfaces that are engaging and enjoyable to use. I love experimenting with new ideas, exploring different technologies, and finding creative ways to make digital experiences memorable.
